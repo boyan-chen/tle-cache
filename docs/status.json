@@ -1,23 +1,31 @@
 {
-  "generatedUtc": "2026-12-08T00:39:20Z",
+  "generatedUtc": "2026-12-08T02:25:20Z",
   "source": "celestrak",
   "minimumSuccessIntervalSeconds": 7200,
   "groups": {
     "active": {
       "ok": true,
+      "skipped": true,
       "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=ACTIVE&FORMAT=TLE",
       "path": "active.tle",
-      "satelliteCount": 15791,
+      "reason": "Last successful update is still fresh; next upstream fetch allowed in 842 seconds.",
+      "keptPreviousFile": true,
       "updatedUtc": "2026-12-08T00:39:23Z",
-      "elapsedSeconds": 3.473
+      "checkedUtc": "2026-12-08T02:25:20Z",
+      "satelliteCount": 15791,
+      "nextAllowedFetchUtc": "2026-12-08T02:39:23Z"
     },
     "starlink": {
       "ok": true,
+      "skipped": true,
       "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=STARLINK&FORMAT=TLE",
       "path": "starlink.tle",
-      "satelliteCount": 10564,
+      "reason": "Last successful update is still fresh; next upstream fetch allowed in 845 seconds.",
+      "keptPreviousFile": true,
       "updatedUtc": "2026-12-08T00:39:26Z",
-      "elapsedSeconds": 2.556
+      "checkedUtc": "2026-12-08T02:25:20Z",
+      "satelliteCount": 10564,
+      "nextAllowedFetchUtc": "2026-12-08T02:39:26Z"
     }
   },
   "tracked": {
@@ -25,16 +33,20 @@
       "ok": true,
       "path": "formosat.tle",
       "satelliteCount": 1,
-      "updatedUtc": "2026-12-08T00:39:26Z"
+      "updatedUtc": "2026-12-08T02:25:20Z"
     },
     "satellites": [
       {
         "ok": true,
+        "skipped": true,
         "url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=44343&FORMAT=TLE",
         "path": "catalog/44343.tle",
-        "satelliteCount": 1,
+        "reason": "Last successful update is still fresh; next upstream fetch allowed in 845 seconds.",
+        "keptPreviousFile": true,
         "updatedUtc": "2026-12-08T00:39:26Z",
-        "elapsedSeconds": 0.508,
+        "checkedUtc": "2026-12-08T02:25:20Z",
+        "satelliteCount": 1,
+        "nextAllowedFetchUtc": "2026-12-08T02:39:26Z",
         "name": "FORMOSAT-7-3",
         "catnr": "44343"
       }
