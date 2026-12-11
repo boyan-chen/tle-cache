@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-11T04:26:56Z",
+  "generatedUtc": "2026-12-11T06:36:46Z",
   "source": "celestrak",
   "minimumSuccessIntervalSeconds": 7200,
   "groups": {
@@ -8,16 +8,16 @@
       "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=ACTIVE&FORMAT=TLE",
       "path": "active.tle",
       "satelliteCount": 15774,
-      "updatedUtc": "2026-12-11T04:27:01Z",
-      "elapsedSeconds": 4.73
+      "updatedUtc": "2026-12-11T06:36:49Z",
+      "elapsedSeconds": 3.015
     },
     "starlink": {
       "ok": true,
       "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=STARLINK&FORMAT=TLE",
       "path": "starlink.tle",
       "satelliteCount": 10551,
-      "updatedUtc": "2026-12-11T04:27:07Z",
-      "elapsedSeconds": 6.45
+      "updatedUtc": "2026-12-11T06:36:51Z",
+      "elapsedSeconds": 2.162
     }
   },
   "tracked": {
@@ -25,7 +25,7 @@
       "ok": true,
       "path": "formosat.tle",
       "satelliteCount": 1,
-      "updatedUtc": "2026-12-11T04:27:08Z"
+      "updatedUtc": "2026-12-11T06:36:51Z"
     },
     "satellites": [
       {
@@ -33,8 +33,8 @@
         "url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=44343&FORMAT=TLE",
         "path": "catalog/44343.tle",
         "satelliteCount": 1,
-        "updatedUtc": "2026-12-11T04:27:08Z",
-        "elapsedSeconds": 0.293,
+        "updatedUtc": "2026-12-11T06:36:51Z",
+        "elapsedSeconds": 0.451,
         "name": "FORMOSAT-7-3",
         "catnr": "44343"
       }
