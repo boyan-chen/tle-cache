@@ -1,31 +1,23 @@
 {
-  "generatedUtc": "2026-12-29T06:29:33Z",
+  "generatedUtc": "2026-12-29T08:24:04Z",
   "source": "celestrak",
   "minimumSuccessIntervalSeconds": 7200,
   "groups": {
     "active": {
       "ok": true,
-      "skipped": true,
       "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=ACTIVE&FORMAT=TLE",
       "path": "active.tle",
-      "reason": "Last successful update is still fresh; next upstream fetch allowed in 138 seconds.",
-      "keptPreviousFile": true,
-      "updatedUtc": "2026-12-29T04:31:52Z",
-      "checkedUtc": "2026-12-29T06:29:33Z",
       "satelliteCount": 15727,
-      "nextAllowedFetchUtc": "2026-12-29T06:31:52Z"
+      "updatedUtc": "2026-12-29T08:24:07Z",
+      "elapsedSeconds": 3.111
     },
     "starlink": {
       "ok": true,
-      "skipped": true,
       "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=STARLINK&FORMAT=TLE",
       "path": "starlink.tle",
-      "reason": "Last successful update is still fresh; next upstream fetch allowed in 140 seconds.",
-      "keptPreviousFile": true,
-      "updatedUtc": "2026-12-29T04:31:54Z",
-      "checkedUtc": "2026-12-29T06:29:33Z",
       "satelliteCount": 10520,
-      "nextAllowedFetchUtc": "2026-12-29T06:31:54Z"
+      "updatedUtc": "2026-12-29T08:24:09Z",
+      "elapsedSeconds": 2.02
     }
   },
   "tracked": {
@@ -33,20 +25,16 @@
       "ok": true,
       "path": "formosat.tle",
       "satelliteCount": 1,
-      "updatedUtc": "2026-12-29T06:29:33Z"
+      "updatedUtc": "2026-12-29T08:24:09Z"
     },
     "satellites": [
       {
         "ok": true,
-        "skipped": true,
         "url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=44343&FORMAT=TLE",
         "path": "catalog/44343.tle",
-        "reason": "Last successful update is still fresh; next upstream fetch allowed in 140 seconds.",
-        "keptPreviousFile": true,
-        "updatedUtc": "2026-12-29T04:31:54Z",
-        "checkedUtc": "2026-12-29T06:29:33Z",
         "satelliteCount": 1,
-        "nextAllowedFetchUtc": "2026-12-29T06:31:54Z",
+        "updatedUtc": "2026-12-29T08:24:09Z",
+        "elapsedSeconds": 0.163,
         "name": "FORMOSAT-7-3",
         "catnr": "44343"
       }
